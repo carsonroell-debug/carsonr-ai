@@ -13,7 +13,7 @@
   "contact": {
     "email": "carson.roell@gmail.com",
     "booking": "https://calendly.com/carson-roell/one-on-one",
-    "linkedin": "https://www.linkedin.com/in/carson-roell-914433254",
+    "linkedin": "https://www.linkedin.com/in/carson-roell",
     "github": [
       "https://github.com/carsonroell-debug",
       "https://github.com/carsonlabs"
@@ -35,13 +35,20 @@
         },
         {
           "name": "Trial",
-          "price": { "amount": 200, "currency": "USD" },
+          "price": {
+            "amount": 200,
+            "currency": "USD"
+          },
           "includes": "4 clips from one episode, captions and titles included, back in 3 days, one round of changes",
           "buy": "https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00"
         },
         {
           "name": "Monthly",
-          "price": { "amount": 400, "currency": "USD", "interval": "month" },
+          "price": {
+            "amount": 400,
+            "currency": "USD",
+            "interval": "month"
+          },
           "includes": "8 clips a month from the host's episodes, about two a week. Month to month, cancel anytime.",
           "buy": "https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01"
         }
@@ -61,7 +68,10 @@
       "name": "FollowUp Machine",
       "for": "Home-service agencies and service businesses",
       "summary": "A fixed-scope lead-response install: one workflow, tested and handed over.",
-      "price": { "amount": 750, "currency": "CAD" },
+      "price": {
+        "amount": 750,
+        "currency": "CAD"
+      },
       "page": "https://followup.carsonr.ai/"
     },
     {
@@ -119,16 +129,68 @@
   ],
   "packages": {
     "npm": [
-      { "name": "llm-tax", "url": "https://www.npmjs.com/package/llm-tax" },
-      { "name": "git-roast", "url": "https://www.npmjs.com/package/git-roast" },
-      { "name": "routelayer", "url": "https://www.npmjs.com/package/routelayer" },
-      { "name": "forgetai", "url": "https://www.npmjs.com/package/forgetai" },
-      { "name": "roast-my-site", "url": "https://www.npmjs.com/package/roast-my-site" }
+      {
+        "name": "llm-tax",
+        "url": "https://www.npmjs.com/package/llm-tax"
+      },
+      {
+        "name": "git-roast",
+        "url": "https://www.npmjs.com/package/git-roast"
+      },
+      {
+        "name": "roast-my-site",
+        "url": "https://www.npmjs.com/package/roast-my-site"
+      },
+      {
+        "name": "routelayer",
+        "url": "https://www.npmjs.com/package/routelayer"
+      },
+      {
+        "name": "forgetai",
+        "url": "https://www.npmjs.com/package/forgetai"
+      },
+      {
+        "name": "selfheal-mcp",
+        "url": "https://www.npmjs.com/package/selfheal-mcp"
+      },
+      {
+        "name": "sitehealth-mcp",
+        "url": "https://www.npmjs.com/package/sitehealth-mcp"
+      },
+      {
+        "name": "graceful-fail",
+        "url": "https://www.npmjs.com/package/graceful-fail"
+      },
+      {
+        "name": "linkrescue",
+        "url": "https://www.npmjs.com/package/linkrescue"
+      },
+      {
+        "name": "bigflightdeals-mcp",
+        "url": "https://www.npmjs.com/package/bigflightdeals-mcp"
+      },
+      {
+        "name": "veritas-mcp-server",
+        "url": "https://www.npmjs.com/package/veritas-mcp-server"
+      }
     ],
     "pypi": [
-      { "name": "linkrescue-mcp", "url": "https://pypi.org/project/linkrescue-mcp/" },
-      { "name": "leadenrich-mcp", "url": "https://pypi.org/project/leadenrich-mcp/" },
-      { "name": "routelayer", "url": "https://pypi.org/project/routelayer/" }
+      {
+        "name": "linkrescue-mcp",
+        "url": "https://pypi.org/project/linkrescue-mcp/"
+      },
+      {
+        "name": "leadenrich-mcp",
+        "url": "https://pypi.org/project/leadenrich-mcp/"
+      },
+      {
+        "name": "routelayer",
+        "url": "https://pypi.org/project/routelayer/"
+      },
+      {
+        "name": "graceful-fail",
+        "url": "https://pypi.org/project/graceful-fail/"
+      }
     ]
   },
   "hiring": {

@@ -21,13 +21,13 @@ The same facts are available as JSON at https://www.carsonr.ai/carson.json and o
 - [Cold Email Grader](https://www.carsonr.ai/grader): paste a cold email, get a scored teardown and a rewrite. Runs on Claude.
 - [LinkRescue](https://www.linkrescue.io): agent-native commerce observability; affiliate link checks over MCP and a REST API.
 - [York Living Cost](https://www.yorklivingcost.ca): cost-of-living calculator for towns across York Region, Ontario.
-- Published packages. npm: llm-tax, git-roast, routelayer, forgetai, roast-my-site (https://www.npmjs.com/~crollin). PyPI: linkrescue-mcp, leadenrich-mcp, routelayer.
+- Published packages. npm: llm-tax, git-roast, roast-my-site, routelayer, forgetai, selfheal-mcp, sitehealth-mcp, graceful-fail, linkrescue, bigflightdeals-mcp, veritas-mcp-server (https://www.npmjs.com/~crollin). PyPI: linkrescue-mcp, leadenrich-mcp, routelayer, graceful-fail.
 
 ## Contact
 
 - Email: carson.roell@gmail.com
 - Book a call: https://calendly.com/carson-roell/one-on-one
-- LinkedIn: https://www.linkedin.com/in/carson-roell-914433254
+- LinkedIn: https://www.linkedin.com/in/carson-roell
 - GitHub: https://github.com/carsonroell-debug and https://github.com/carsonlabs
 - Based in Toronto, Ontario (Eastern Time)
 

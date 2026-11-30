@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-11-30",
+    "scope": "app",
+    "macrostructure": "Long Document (builder, case-study, playbook, resume) + Workbench (grader)",
+    "theme": "custom (design.md)",
+    "enrichment": "none",
+    "brief": "Subpages restyled onto the homepage system: site.css + design.md; resume prints light"
+  },
+  {
+    "date": "2026-11-30",
     "macrostructure": "Map / Diagram",
     "theme": "custom",
     "theme_axes": "dark / geometric-sans / chromatic-other (green)",

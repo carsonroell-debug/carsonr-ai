@@ -2,340 +2,234 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carson Roell — Marketing Operator: software, built with agent leverage</title>
-  <meta name="description" content="Carson Roell — Marketing Operator, Toronto. Software built with agent leverage: FollowUp Machine and a custom CRM running a painting business. Toronto, Eastern Time. Available for full-time remote roles.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carson Roell · How I build: software with agent leverage</title>
+  <meta name="description" content="Carson Roell, marketing operator in Toronto, ships production software with AI coding agents: Clip Studio, FollowUp Machine, a CRM running a real painting business, and the systems behind them.">
+  <link rel="canonical" href="https://www.carsonr.ai/builder">
+  <meta name="theme-color" content="#0a1210">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://carsonr.ai/builder">
-  <meta property="og:title" content="Carson Roell — Marketing Operator">
-  <meta property="og:description" content="I don't write most of my code. I direct the agents that do — and everything below is live, operated, and maintained by one person.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231a1915'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23FBFAF7' text-anchor='middle'%3ECR%3C/text%3E%3C/svg%3E">
+  <meta property="og:url" content="https://www.carsonr.ai/builder">
+  <meta property="og:title" content="Carson Roell · How I build">
+  <meta property="og:description" content="I don’t write most of my code. I direct the agents that do, and everything below is live, operated and maintained by one person.">
+  <meta property="og:image" content="https://www.carsonr.ai/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a1210'/%3E%3Crect x='14' y='44' width='12' height='5' fill='%2349e08f'/%3E%3Ctext x='14' y='38' font-family='monospace' font-size='26' fill='%23eef4f1'%3ECR%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/site.css">
   <style>
-    :root {
-      --paper: #fbfaf7;
-      --ink: #1a1915;
-      --muted: #6d6b62;
-      --rule: #e6e3da;
-      --accent: #234e3f;
-      --accent-soft: #eef2ef;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      line-height: 1.65;
-      font-size: 16.5px;
-      -webkit-font-smoothing: antialiased;
-    }
-    .serif { font-family: 'Newsreader', Georgia, serif; }
-    .wrap { max-width: 880px; margin: 0 auto; padding: 0 28px; }
-    a { color: var(--ink); }
-
-    .microlabel {
-      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em;
-      text-transform: uppercase; color: var(--accent);
-    }
-
-    header { border-bottom: 1px solid var(--rule); }
-    .nav { display: flex; align-items: baseline; justify-content: space-between; padding: 26px 0; }
-    .wordmark {
-      font-family: 'Newsreader', Georgia, serif; font-size: 1.35rem; font-weight: 500;
-      text-decoration: none; letter-spacing: -0.01em;
-    }
-    .nav nav { display: flex; gap: 28px; }
-    .nav nav a {
-      font-size: 0.8rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
-      text-decoration: none; color: var(--muted); transition: color 0.15s ease;
-    }
-    .nav nav a:hover { color: var(--ink); }
-
-    .hero { padding: 96px 0 88px; border-bottom: 1px solid var(--rule); }
-    .hero h1 {
-      font-family: 'Newsreader', Georgia, serif; font-weight: 500;
-      font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.08; letter-spacing: -0.02em;
-      margin: 22px 0 28px; max-width: 17ch;
-    }
-    .hero .intro { max-width: 58ch; color: var(--muted); margin-bottom: 36px; }
-    .hero .intro strong { color: var(--ink); font-weight: 600; }
-    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
-    .btn {
-      display: inline-block; text-decoration: none; font-size: 0.88rem; font-weight: 600;
-      padding: 13px 26px; border-radius: 4px; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-    .btn-solid { background: var(--ink); color: var(--paper); }
-    .btn-solid:hover { background: var(--accent); }
-    .btn-line { border: 1px solid var(--rule); color: var(--ink); }
-    .btn-line:hover { border-color: var(--ink); }
-    .hero-meta { margin-top: 44px; font-size: 0.85rem; color: var(--muted); }
-    .hero-meta a { color: var(--muted); }
-    .hero-meta a:hover { color: var(--ink); }
-
-    section { padding: 84px 0; border-bottom: 1px solid var(--rule); }
-    .sec-head { display: flex; align-items: baseline; gap: 18px; margin-bottom: 56px; }
-    .sec-head .no {
-      font-family: 'Newsreader', Georgia, serif; font-style: italic;
-      font-size: 1rem; color: var(--accent);
-    }
-    .sec-head h2 {
-      font-family: 'Newsreader', Georgia, serif; font-weight: 500;
-      font-size: 1.7rem; letter-spacing: -0.01em;
-    }
-
-    .work-item {
-      display: grid; grid-template-columns: 84px 1fr; gap: 24px;
-      padding: 40px 0; border-top: 1px solid var(--rule);
-    }
-    .work-item:first-of-type { border-top: none; padding-top: 0; }
-    .work-no {
-      font-family: 'Newsreader', Georgia, serif; font-style: italic;
-      font-size: 2rem; color: var(--accent); line-height: 1;
-    }
-    .work-item h3 {
-      font-family: 'Newsreader', Georgia, serif; font-weight: 500;
-      font-size: 1.45rem; letter-spacing: -0.01em; margin-bottom: 4px;
-    }
-    .work-role { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
-    .work-item p.desc { color: var(--muted); max-width: 62ch; margin-bottom: 18px; }
-    .work-item p.desc strong { color: var(--ink); font-weight: 600; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag {
-      font-size: 0.74rem; font-weight: 500; letter-spacing: 0.04em;
-      background: var(--accent-soft); color: var(--accent);
-      padding: 4px 12px; border-radius: 999px;
-    }
-    .also-built { margin: 56px 0 4px; }
-    .work-link { display: inline-block; margin-top: 16px; margin-right: 18px; font-size: 0.85rem; font-weight: 500; color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
-    .work-link:hover { color: var(--ink); }
-
-    .plain p { max-width: 62ch; color: var(--muted); margin-bottom: 20px; }
-    .plain p strong { color: var(--ink); font-weight: 600; }
-
-    blockquote {
-      font-family: 'Newsreader', Georgia, serif; font-size: 1.35rem; line-height: 1.45;
-      max-width: 30ch; color: var(--ink); border-left: 2px solid var(--accent);
-      padding-left: 22px; margin: 34px 0;
-    }
-
-    .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; }
-    .stack-grid h4 {
-      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--ink); margin-bottom: 12px;
-    }
-    .stack-grid ul { list-style: none; }
-    .stack-grid li { color: var(--muted); font-size: 0.92rem; padding: 3px 0; }
-
-    footer { padding: 64px 0 80px; }
-    .foot { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; }
-    .foot .links { display: flex; gap: 24px; }
-    .foot a { font-size: 0.85rem; color: var(--muted); text-decoration: none; }
-    .foot a:hover { color: var(--ink); }
-
-    @media (max-width: 640px) {
-      .work-item { grid-template-columns: 1fr; gap: 8px; }
-      .work-no { font-size: 1.4rem; }
+    /* Hallmark · genre: atmospheric · macrostructure: Long Document · design-system: design.md · designed-as-app */
+    .systems { list-style: none; margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+    .sys { display: grid; gap: var(--space-xs) var(--space-xl); padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+    .sys h3 { font-size: var(--text-lg); font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+    .sys__role { margin-top: var(--space-2xs); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-neutral); }
+    .sys__now { color: var(--color-accent); }
+    .sys__body > * + * { margin-top: var(--space-sm); }
+    .sys__link { font-family: var(--font-mono); font-size: var(--text-xs); white-space: nowrap; }
+    .subhead { margin-top: var(--space-2xl); font-size: var(--text-xl); font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; }
+    .stackgrid { display: grid; gap: var(--space-lg); margin-top: var(--space-lg); }
+    .stackgrid h3 { font-size: var(--text-sm); font-weight: 600; }
+    .stackgrid ul { list-style: none; margin-top: var(--space-xs); font-size: var(--text-sm); }
+    .stackgrid li { padding-block: var(--space-2xs); border-top: var(--rule-hair) solid var(--color-rule); }
+    @media (min-width: 60rem) {
+      .sys { grid-template-columns: minmax(0, 16rem) minmax(0, 1fr); }
+      .stackgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
   </style>
 </head>
 <body>
+  <a class="skip" href="#work">Skip to the systems</a>
 
-<header>
-  <div class="wrap nav">
-    <a class="wordmark" href="/">Carson Roell</a>
-    <nav aria-label="Site navigation">
-      <a href="#work">Systems</a>
-      <a href="#method">Method</a>
-      <a href="/case-study">Case study</a>
-      <a href="/resume">Resume</a>
-      <a href="/">Marketing</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <div class="wrap hero">
-    <span class="microlabel">Marketing Operator · Agent leverage · Toronto (ET)</span>
-    <h1>I don't write most of my code. I direct the agents that do.</h1>
-    <p class="intro">
-      I'm a marketing operator by training (BComm, Guelph) who ships
-      <strong>production software with AI coding agents</strong> — Claude Code daily,
-      Claude API + MCP in everything. No CS degree, no engineering title, and every system
-      below is <strong>live, solo-built, and operated by me</strong>: deploys, monitoring,
-      billing, and the failure modes at 2 a.m. If you're hiring people who ship with agents
-      rather than despite them, that's the whole profile.
-      <strong>Available now for full-time remote roles — open to contract.</strong>
-    </p>
-    <div class="hero-actions">
-      <a class="btn btn-solid" href="mailto:carson.roell@gmail.com">carson.roell@gmail.com</a>
-      <a class="btn btn-line" href="#work">See what's live</a>
+  <header class="top">
+    <div class="wrap top__in">
+      <div class="top__id"><a class="wordmark" href="/">Carson Roell</a><span class="crumb">/builder</span></div>
+      <nav class="term" aria-label="Lanes">
+        <span class="term__prompt" aria-hidden="true">~$</span>
+        <span aria-hidden="true">carson</span>
+        <a href="/#clips">--clips</a>
+        <a href="/#systems">--systems</a>
+        <a href="/#hire" class="is-here">--hire</a>
+        <a href="/#agents">--agents</a>
+        <span class="term__caret" aria-hidden="true">▮</span>
+      </nav>
     </div>
-    <p class="hero-meta">Eastern Time (UTC-5) · Remote-native · <a href="https://www.linkedin.com/in/carson-roell/">LinkedIn</a></p>
-  </div>
+  </header>
 
-  <section id="work">
+  <main>
+    <div class="doc-hero">
+      <div class="wrap">
+        <h1>I don’t write most of my code. I direct the agents that do.</h1>
+        <p class="lede">
+          I’m a marketing operator by training (BComm, Guelph) who ships <strong>production software
+          with AI coding agents</strong>: Claude Code daily, Claude API and MCP in everything. No CS
+          degree, no engineering title, and every system below is <strong>live, solo-built and operated
+          by me</strong>: deploys, monitoring, billing, and the failure modes at 2 a.m. If you’re hiring
+          people who ship with agents rather than despite them, that’s the whole profile.
+          <strong>Available now for full-time remote roles; open to contract.</strong>
+        </p>
+        <div class="actions">
+          <a class="btn btn--solid" href="mailto:carson.roell@gmail.com">Email me</a>
+          <a class="btn btn--line" href="/resume">Résumé</a>
+          <a class="btn btn--line" href="#work">See what’s live</a>
+        </div>
+        <p class="meta-line">Eastern Time · remote-native · <a href="https://www.linkedin.com/in/carson-roell">LinkedIn</a> · <a href="https://github.com/carsonroell-debug">GitHub</a></p>
+      </div>
+    </div>
+
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <h2 id="work-h" class="subhead" style="margin-top:0">Live systems: one person, agent leverage</h2>
+        <ol class="systems">
+          <li class="sys">
+            <div>
+              <h3>Clip Studio</h3>
+              <p class="sys__role"><span class="sys__now">current work</span> · Python · Whisper · ffmpeg · Stripe</p>
+            </div>
+            <div class="sys__body">
+              <p>The engine behind my podcast clips service: <strong>an episode from an RSS feed, YouTube or a
+              file goes in; captioned vertical clips, titles and post copy come out</strong>, with word-level
+              caption timing and loudness matched to −14 LUFS. An agent proposes the moments from the whole
+              transcript; I approve every clip before it ships. Sold as a US$200 trial and a US$400/month
+              retainer.</p>
+              <div class="chips"><span class="chip">media pipeline</span><span class="chip">agent + human review</span><span class="chip">Stripe checkout</span></div>
+              <a class="sys__link" href="/#clips">carsonr.ai/#clips</a>
+            </div>
+          </li>
+          <li class="sys">
+            <div>
+              <h3>FollowUp Machine</h3>
+              <p class="sys__role"><span class="sys__now">current work</span> · lead response · fixed scope</p>
+            </div>
+            <div class="sys__body">
+              <p>Fixed-scope lead-response installs for service businesses: <strong>one lead source, one
+              workflow, tested and handed over, for C$750</strong>, 50% to start and 50% on acceptance. The
+              live landing page has the scope, the boundaries and a booking link.</p>
+              <div class="chips"><span class="chip">lead follow-up</span><span class="chip">fixed-price install</span></div>
+              <a class="sys__link" href="https://followup.carsonr.ai/">followup.carsonr.ai</a>
+            </div>
+          </li>
+          <li class="sys">
+            <div>
+              <h3>Cut n’ Roell: painting business on a custom CRM</h3>
+              <p class="sys__role">owner and operator, 2023–2025 · Next.js + Neon</p>
+            </div>
+            <div class="sys__body">
+              <p>A painting business in Muskoka and York Region, built from zero (<strong>referral
+              pipeline, quoting, scheduling, collections</strong>) and run on a custom CRM built for it:
+              quotes, invoicing and a lead pipeline. The original P&amp;L behind everything else on this page.</p>
+              <div class="chips"><span class="chip">pipeline from scratch</span><span class="chip">customer follow-up</span><span class="chip">owner-operator</span></div>
+              <a class="sys__link" href="https://cutnroell.vercel.app">cutnroell.vercel.app</a>
+            </div>
+          </li>
+        </ol>
+
+        <h2 class="subhead">Also built</h2>
+        <ol class="systems">
+          <li class="sys">
+            <div>
+              <h3>JARVIS (Muse): personal agent and life-OS</h3>
+              <p class="sys__role">Next.js · Neon Postgres · Claude API · Web Push · Google Calendar API</p>
+            </div>
+            <div class="sys__body">
+              <p>A personal operating system as an installable PWA plus Telegram: <strong>natural-language
+              capture, AI-generated daily briefings, cross-device sync, push nudges on cron, Google Calendar
+              auto time-blocking, and errands run by agents on a VPS, each gated by my approval.</strong> The
+              hard part wasn’t features, it was reliability, like diagnosing a push pipeline that conflated
+              permission with subscription and silently swallowed failed sends, then shipping a self-healing
+              re-subscribe. I use it every day, which is the most honest QA there is.</p>
+              <div class="chips"><span class="chip">PWA</span><span class="chip">AI briefings</span><span class="chip">push</span><span class="chip">approval-gated agents</span></div>
+            </div>
+          </li>
+          <li class="sys">
+            <div>
+              <h3>Foreman: autonomous product-health system</h3>
+              <p class="sys__role">Node · scheduled agents · headless Claude pipelines · push dispatch</p>
+            </div>
+            <div class="sys__body">
+              <p>A heartbeat that health-checks my portfolio of live products (deploy rot, paused databases,
+              auth gaps, funnel metrics) and turns anything needing attention into <strong>one-tap action cards
+              with pre-written payloads, pushed to my phone.</strong> Battle scars included: scheduled tasks
+              silently skipping on battery power, offline runs painting false all-red alerts, and a
+              dueling-systemd-unit restart loop on a remote agent VPS (656 restarts) traced and killed.</p>
+              <div class="chips"><span class="chip">agent orchestration</span><span class="chip">observability</span><span class="chip">ops debugging</span></div>
+            </div>
+          </li>
+          <li class="sys">
+            <div>
+              <h3>LinkRescue: affiliate-link integrity</h3>
+              <p class="sys__role">TypeScript monorepo · custom crawler · Stripe · Vercel</p>
+            </div>
+            <div class="sys__body">
+              <p>Link-rot monitoring for affiliate publishers, including real crawler infrastructure:
+              <strong>time-budgeted scans with graceful partial results, parallel link checking with a
+              concurrency-safe domain limiter, and a tiered honest-bot → browser-profile retry
+              strategy.</strong> A data study of ~6,500 links across 50 sites fed a published index: the
+              marketing engine and the product are the same machine, which is very much the point of me.</p>
+              <div class="chips"><span class="chip">crawler infra</span><span class="chip">data pipeline</span><span class="chip">SEO engine</span></div>
+              <a class="sys__link" href="https://www.linkrescue.io">linkrescue.io</a>
+            </div>
+          </li>
+          <li class="sys">
+            <div>
+              <h3>MCP servers and packages</h3>
+              <p class="sys__role">Model Context Protocol · npm · PyPI</p>
+            </div>
+            <div class="sys__body">
+              <p>Published MCP servers: <strong>SelfHeal</strong> (self-healing proxy for MCP servers:
+              retries, circuit breakers, fallback chains) and <strong>SiteHealth</strong> (full website audit
+              in one tool call) on npm, <strong>LeadEnrich</strong> (waterfall enrichment) on PyPI. Plus CLIs
+              and libraries on npm: llm-tax, git-roast, roast-my-site, routelayer, forgetai.</p>
+              <div class="chips"><span class="chip">MCP</span><span class="chip">npm</span><span class="chip">PyPI</span></div>
+              <a class="sys__link" href="https://www.npmjs.com/~crollin">npmjs.com/~crollin</a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="method" aria-labelledby="method-h">
+      <div class="wrap prose">
+        <h2 id="method-h">The method, stated plainly</h2>
+        <blockquote>The agent writes the code. I own everything else.</blockquote>
+        <p>
+          “Everything else” is the actual job: <strong>decomposing the problem, deciding the architecture,
+          catching the agent when it loses the plot, verifying end to end, and operating what ships.</strong>
+          I run multi-agent and headless pipelines with budget caps, keep a shared working-memory protocol so
+          parallel agent sessions don’t collide, and monitor production because I’ve seen what happens when
+          nobody does.
+        </p>
+        <p>
+          The marketing background isn’t a caveat; it’s the other half of the leverage. I build the funnel
+          and the feature as one system: the data study that feeds the blog that feeds the scanner that feeds
+          the upgrade path. <strong>Software that markets itself, built by someone who’s done both jobs.</strong>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stack-h">
+      <div class="wrap">
+        <h2 id="stack-h" class="subhead" style="margin-top:0">What my systems run on</h2>
+        <div class="stackgrid">
+          <div><h3>Build</h3><ul><li>Claude Code (daily driver)</li><li>TypeScript / Node</li><li>Next.js (App Router)</li><li>Postgres (Neon, Supabase)</li><li>Python</li></ul></div>
+          <div><h3>AI in production</h3><ul><li>Claude API · structured outputs</li><li>MCP (servers and clients)</li><li>Agent orchestration</li><li>Prompt-injection hardening</li></ul></div>
+          <div><h3>Ship and operate</h3><ul><li>Vercel · Railway · VPS</li><li>Stripe billing</li><li>Web push · cron · queues</li><li>PostHog · Umami analytics</li></ul></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot-mini">
     <div class="wrap">
-      <div class="sec-head"><span class="no">01</span><h2>Live systems — one person, agent leverage</h2></div>
-
-            <div class="work-item">
-        <div class="work-no">a.</div>
-        <div>
-          <h3>FollowUp Machine — current work</h3>
-          <div class="work-role">Marketing automation · n8n · CRM sync</div>
-          <p class="desc">
-            Fixed-price follow-up automation for local businesses: <strong>instant lead response,
-            a 30-day follow-up sequence, and CRM sync</strong>, with fixed prices agreed up front.
-            This is the current work — see the live landing page for packages and booking.
-          </p>
-          <div class="tags"><span class="tag">Lead follow-up</span><span class="tag">n8n automation</span><span class="tag">Fixed-price install</span></div>
-          <a class="work-link" href="https://followup-machine-two.vercel.app/">followup-machine-two.vercel.app</a>
-        </div>
-      </div>
-
-      <div class="work-item">
-        <div class="work-no">b.</div>
-        <div>
-          <h3>Cut n' Roell — painting business on a custom CRM</h3>
-          <div class="work-role">Owner &amp; operator, 2023–2025 · Next.js + Neon</div>
-          <p class="desc">
-            A painting business in Muskoka and York Region, built from zero —
-            <strong>referral pipeline, quoting, scheduling, collections</strong> — run on a custom
-            CRM built for it: quotes, invoicing, and a lead pipeline. The original P&amp;L behind
-            everything else on this page.
-          </p>
-          <div class="tags"><span class="tag">Pipeline from scratch</span><span class="tag">Customer follow-up</span><span class="tag">Owner-operator</span></div>
-          <a class="work-link" href="https://cutnroell.vercel.app">cutnroell.vercel.app</a>
-        </div>
-      </div>
-
-      <p class="microlabel also-built">Also built</p>
-
-<div class="work-item">
-        <div class="work-no">c.</div>
-        <div>
-          <h3>JARVIS — proactive life-OS PWA</h3>
-          <div class="work-role">Next.js · Neon Postgres · Claude API · Web Push · Google Calendar API</div>
-          <p class="desc">
-            A personal operating system as an installable PWA: <strong>natural-language capture,
-            AI-generated daily briefings, cross-device sync, push nudges on cron, and Google
-            Calendar auto time-blocking.</strong> The hard part wasn't features — it was
-            reliability, like diagnosing a push pipeline that conflated permission with
-            subscription and silently swallowed failed sends, then shipping self-healing
-            re-subscribe. I use it every day, which is the most honest QA there is.
-          </p>
-          <div class="tags"><span class="tag">PWA</span><span class="tag">AI briefings</span><span class="tag">Push notifications</span><span class="tag">Cron pipelines</span></div>
-        </div>
-      </div>
-
-      <div class="work-item">
-        <div class="work-no">d.</div>
-        <div>
-          <h3>Foreman — autonomous product-health system</h3>
-          <div class="work-role">Node · scheduled agents · headless Claude pipelines · push dispatch</div>
-          <p class="desc">
-            A heartbeat that health-checks my portfolio of live products every 3 hours — deploy
-            rot, paused databases, auth gaps, funnel metrics — and turns anything needing
-            attention into <strong>one-tap action cards with pre-written payloads, pushed to my
-            phone.</strong> Battle scars included: scheduled tasks silently skipping on battery
-            power, offline runs painting false all-red alerts, and a dueling-systemd-unit
-            restart loop on a remote agent VPS (656 restarts) traced and killed.
-          </p>
-          <div class="tags"><span class="tag">Agent orchestration</span><span class="tag">Observability</span><span class="tag">Headless LLM</span><span class="tag">Ops debugging</span></div>
-        </div>
-      </div>
-
-      <div class="work-item">
-        <div class="work-no">e.</div>
-        <div>
-          <h3>LinkRescue — affiliate-link integrity SaaS</h3>
-          <div class="work-role">TypeScript monorepo · custom crawler · Stripe · Vercel</div>
-          <p class="desc">
-            Network-agnostic link-rot monitoring for affiliate publishers, including real crawler
-            infrastructure: <strong>time-budgeted scans with graceful partial results, parallel
-            link checking with a concurrency-safe domain limiter, and a tiered honest-bot →
-            browser-profile retry strategy.</strong> Its monthly data study checks ~6,500 links
-            across 50 sites and feeds a published index — the marketing engine and the product
-            are the same machine, which is very much the point of me.
-          </p>
-          <div class="tags"><span class="tag">Crawler infra</span><span class="tag">Data pipeline</span><span class="tag">SEO engine</span><span class="tag">Stripe tiers</span></div>
-          <a class="work-link" href="https://www.linkrescue.io">linkrescue.io</a>
-        </div>
-      </div>
-
-      <div class="work-item">
-        <div class="work-no">f.</div>
-        <div>
-          <h3>MCP servers &amp; a working CRM</h3>
-          <div class="work-role">Model Context Protocol · npm · Next.js + Neon</div>
-          <p class="desc">
-            Published MCP servers — <strong>SelfHeal</strong> (self-healing proxy for unreliable
-            APIs: retries, circuit breakers, observability), <strong>SiteHealth</strong> (full
-            website audit, zero API keys), <strong>LeadEnrich</strong> (waterfall enrichment) —
-            plus a production CRM that runs a real painting business: quotes, invoices, lead
-            pipeline, mined from municipal permit data.
-          </p>
-          <div class="tags"><span class="tag">MCP</span><span class="tag">npm packages</span><span class="tag">Permit-data mining</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="method">
-    <div class="wrap plain">
-      <div class="sec-head"><span class="no">02</span><h2>The method, stated plainly</h2></div>
-      <blockquote>The agent writes the code. I own everything else.</blockquote>
-      <p>
-        "Everything else" is the actual job: <strong>decomposing the problem, deciding the
-        architecture, catching the agent when it loses the plot, verifying end-to-end, and
-        operating what ships.</strong> I run multi-agent and headless pipelines with budget
-        caps, keep a shared working-memory protocol so parallel agent sessions don't collide,
-        and monitor production because I've seen what happens when nobody does.
+      <p class="foot-mini__links">
+        <a href="mailto:carson.roell@gmail.com">carson.roell@gmail.com</a>
+        <a href="/resume">Résumé</a>
+        <a href="/case-study">Case study</a>
+        <a href="https://www.linkedin.com/in/carson-roell">LinkedIn</a>
       </p>
-      <p>
-        The marketing background isn't a caveat — it's the other half of the leverage. I build
-        the funnel and the feature as one system: the data study that feeds the blog that feeds
-        the scanner that feeds the upgrade path. <strong>Software that markets itself, built by
-        someone who's done both jobs.</strong>
-      </p>
+      <p class="foot-mini__sys">© 2026 Carson Roell · Toronto</p>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="sec-head"><span class="no">03</span><h2>What my systems run on</h2></div>
-      <div class="stack-grid">
-        <div>
-          <h4>Build</h4>
-          <ul><li>Claude Code (daily driver)</li><li>TypeScript / Node</li><li>Next.js (App Router)</li><li>Postgres (Neon, Supabase)</li></ul>
-        </div>
-        <div>
-          <h4>AI in production</h4>
-          <ul><li>Claude API · structured outputs</li><li>MCP (servers &amp; clients)</li><li>Agent orchestration</li><li>Prompt-injection hardening</li></ul>
-        </div>
-        <div>
-          <h4>Ship &amp; operate</h4>
-          <ul><li>Vercel · Railway · VPS</li><li>Stripe billing</li><li>Web push · cron · queues</li><li>PostHog · Umami analytics</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <span style="font-size:0.85rem;color:var(--muted)">© 2026 Carson Roell — Toronto, Canada</span>
-    <div class="links">
-      <a href="mailto:carson.roell@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/carson-roell/">LinkedIn</a>
-      <a href="/case-study">Case study</a>
-      <a href="/resume">Resume</a>
-      <a href="/">Marketing side</a>
-    </div>
-  </div>
-</footer>
-
+  </footer>
 </body>
 </html>

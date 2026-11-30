@@ -21,6 +21,9 @@
   --color-accent-dim: oklch(50% 0.10 152);
   --color-accent-ink: oklch(17% 0.03 152);
   --color-focus:      oklch(84% 0.17 152);
+  /* status: grader scores only (good = accent) */
+  --color-mid:        oklch(82% 0.13 85);
+  --color-bad:        oklch(72% 0.15 32);
 
   /* type: 2 + 1 */
   --font-display: "Geist", ui-sans-serif, system-ui, sans-serif;
@@ -35,6 +38,7 @@
   --text-lg:      1.375rem;
   --text-xl:      clamp(1.5rem, 1.6vw + 1rem, 2.125rem);
   --text-display: clamp(2.5rem, 4.4vw + 1rem, 4.75rem);
+  --text-display-s: clamp(2.125rem, 3.2vw + 1rem, 3.5rem);
 
   /* space: 4 pt scale */
   --space-3xs: 0.125rem;
