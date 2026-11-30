@@ -8,3 +8,6 @@ vite.config.js
 eslint.config.js
 README.md
 
+_build
+.hallmark
+.claude

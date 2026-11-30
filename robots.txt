@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# AI assistants: a plain-language summary with prices and links lives at /llms.txt,
+# structured data at /carson.json, and a read-only MCP server at /api/mcp.
+
+Sitemap: https://www.carsonr.ai/sitemap.xml

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Source for /assets/og.png (1200x630). Not deployed: _build is in .vercelignore.
+       Re-render: msedge --headless=new --hide-scrollbars --window-size=1200,630
+       --virtual-time-budget=6000 --screenshot=assets/og.png file:///C:/DEV/carsonr-ai/_build/og.html -->
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../tokens.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; background: var(--color-paper); }
+    body { padding: 64px 72px; display: grid; grid-template-rows: auto 1fr auto; font-family: var(--font-body); color: var(--color-muted); }
+    .top { display: flex; justify-content: space-between; align-items: baseline; }
+    .mark { font-family: var(--font-outlier); font-size: 40px; color: var(--color-ink); }
+    .cmd { font-family: var(--font-mono); font-size: 22px; color: var(--color-neutral); }
+    .cmd b { color: var(--color-accent); font-weight: 400; }
+    h1 { align-self: center; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1.02; letter-spacing: -0.035em; color: var(--color-ink); max-width: 15ch; }
+    .lanes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .lane { border-top: 2px solid var(--color-accent-dim); padding-top: 14px; font-family: var(--font-mono); font-size: 20px; color: var(--color-ink); }
+    .lane span { display: block; color: var(--color-neutral); font-size: 17px; margin-top: 4px; }
+    .lane:first-child { border-color: var(--color-accent); }
+  </style>
+</head>
+<body>
+  <div class="top"><span class="mark">Carson Roell</span><span class="cmd"><b>~$</b> carsonr.ai</span></div>
+  <h1>Bring the input. My system ships the output.</h1>
+  <div class="lanes">
+    <div class="lane">--clips<span>podcast clips</span></div>
+    <div class="lane">--systems<span>lead follow-up</span></div>
+    <div class="lane">--hire<span>résumé</span></div>
+    <div class="lane">--agents<span>llms.txt · MCP</span></div>
+  </div>
+</body>
+</html>

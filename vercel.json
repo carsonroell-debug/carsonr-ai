@@ -7,7 +7,27 @@
   "functions": {
     "api/grade.js": {
       "maxDuration": 60
+    },
+    "api/mcp.js": {
+      "maxDuration": 10
+    },
+    "api/status.js": {
+      "maxDuration": 5
     }
-  }
+  },
+  "headers": [
+    {
+      "source": "/llms.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    },
+    {
+      "source": "/carson.json",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
 }
-

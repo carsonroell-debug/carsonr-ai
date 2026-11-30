@@ -1,0 +1,38 @@
+# Carson Roell
+
+> Builder in Toronto, Canada, running a one-person studio where AI agents do the repetitive work and Carson approves everything that ships. Sells podcast clip editing (US$200 trial, US$400 a month) and a fixed-scope lead follow-up install for service businesses (C$750). Open to hiring conversations.
+
+The same facts are available as JSON at https://www.carsonr.ai/carson.json and over MCP at https://www.carsonr.ai/api/mcp (read-only tools: get_services, get_contact, get_work). Prices and links here were last checked on 2026-11-30.
+
+## Services
+
+- [Podcast clips](https://www.carsonr.ai/#clips): vertical clips for YouTube Shorts, Instagram Reels and TikTok, with the hook and captions burned in, plus a title and post caption for each. An agent reads the whole transcript and proposes moments; Carson watches and approves every clip.
+  - Free sample: one clip from an episode of the host's choosing. Email an episode link to carson.roell@gmail.com.
+  - Trial, US$200: 4 clips from one episode, back in 3 days with one round of changes. Buy: https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00
+  - Monthly, US$400 a month: 8 clips a month, about two a week, month to month, cancel anytime. Buy: https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01
+- [FollowUp Machine](https://followup.carsonr.ai/): a C$750 fixed-scope lead-response install for home-service agencies and service businesses. One workflow, tested and handed over.
+- [Free intro call](https://calendly.com/carson-roell/one-on-one): for any other repetitive job, to see whether an agent should do it.
+
+## Work
+
+- Clip Studio: turns a podcast episode (RSS feed, YouTube or a file) into captioned vertical clips, titles and post copy. Python, Whisper, ffmpeg. In production since November 2026. Private.
+- Muse: Carson's personal agent, a phone dashboard plus Telegram. Agents on a server run errands, and nothing goes out without his approval. Private.
+- Foreman: the studio's scheduler and watchdog. Runs recurring jobs, checks the agents are alive, backs up the code every hour. Private.
+- [Cold Email Grader](https://www.carsonr.ai/grader): paste a cold email, get a scored teardown and a rewrite. Runs on Claude.
+- [LinkRescue](https://www.linkrescue.io): agent-native commerce observability; affiliate link checks over MCP and a REST API.
+- [York Living Cost](https://www.yorklivingcost.ca): cost-of-living calculator for towns across York Region, Ontario.
+- Published packages. npm: llm-tax, git-roast, routelayer, forgetai, roast-my-site (https://www.npmjs.com/~crollin). PyPI: linkrescue-mcp, leadenrich-mcp, routelayer.
+
+## Contact
+
+- Email: carson.roell@gmail.com
+- Book a call: https://calendly.com/carson-roell/one-on-one
+- LinkedIn: https://www.linkedin.com/in/carson-roell-914433254
+- GitHub: https://github.com/carsonroell-debug and https://github.com/carsonlabs
+- Based in Toronto, Ontario (Eastern Time)
+
+## Optional
+
+- [Résumé](https://www.carsonr.ai/resume)
+- [How Carson builds with agents](https://www.carsonr.ai/builder)
+- [Field notes on running marketing with agents](https://www.carsonr.ai/playbook)
