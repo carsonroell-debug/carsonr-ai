@@ -8,7 +8,7 @@ The same facts are available as JSON at https://www.carsonr.ai/carson.json and o
 
 - [Podcast clips](https://www.carsonr.ai/clips): vertical clips for YouTube Shorts, Instagram Reels and TikTok, with the hook and captions burned in, plus a title and post caption for each. An agent reads the whole transcript and proposes moments; Carson watches and approves every clip.
   - Free sample: one clip from an episode of the host's choosing. Email an episode link to carson.roell@gmail.com.
-  - Trial, US$200: 4 clips from one episode, back in 3 days with one round of changes. Buy: https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00
+  - Trial, US$200: 4 clips from one episode, back in 3 days with one round of changes. Refunded if the clips don't work for the host (tell Carson within 7 days of delivery). Buy: https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00
   - Monthly, US$400 a month: 8 clips a month, about two a week, month to month, cancel anytime. Buy: https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01
 - [FollowUp Machine](https://followup.carsonr.ai/): a C$750 fixed-scope lead-response install for home-service agencies and service businesses. One workflow, tested and handed over.
 - [Free intro call](https://calendly.com/carson-roell/one-on-one): for any other repetitive job, to see whether an agent should do it.

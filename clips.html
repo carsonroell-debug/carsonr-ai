@@ -28,6 +28,12 @@
     .sec-title { font-size: var(--text-xl); font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; max-width: 24ch; }
     .sec-lede { margin-top: var(--space-sm); max-width: 62ch; }
 
+    .reel { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(14rem, 70%); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; margin-top: var(--space-xl); padding-bottom: var(--space-xs); }
+    .reel figure { scroll-snap-align: start; }
+    .reel video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-node); }
+    .reel figcaption { margin-top: var(--space-xs); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-neutral); }
+    .credit { margin-top: var(--space-md); font-size: var(--text-xs); color: var(--color-neutral); }
+
     /* the process, drawn as the same wire as the homepage map */
     .flow { list-style: none; position: relative; display: grid; gap: var(--space-sm); margin-top: var(--space-xl); padding-left: var(--space-lg); }
     .flow::before { content: ""; position: absolute; left: 0.3rem; top: 0.75rem; bottom: 0.75rem; width: var(--rule-hair); background: var(--color-accent-dim); }
@@ -47,6 +53,7 @@
     .step__price small { font-size: var(--text-sm); color: var(--color-neutral); }
     .step p:not([class]) { font-size: var(--text-sm); }
     .step .btn { margin-top: var(--space-sm); justify-self: start; }
+    .step__guarantee { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-accent); }
 
     .spec { margin-top: var(--space-xl); display: grid; font-size: var(--text-sm); border-top: var(--rule-hair) solid var(--color-rule); }
     .spec div { display: grid; gap: var(--space-3xs); padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
@@ -71,6 +78,7 @@
       .spec div { grid-template-columns: 10ch minmax(0, 1fr); gap: var(--space-md); }
     }
     @media (min-width: 60rem) {
+      .reel { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; }
       .flow { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-lg); padding-left: 0; padding-top: var(--space-lg); }
       .flow::before { left: 0; right: 0; top: 0.3rem; bottom: auto; width: auto; height: var(--rule-hair); }
       .stage::before { left: var(--space-lg); top: calc(-1 * var(--space-lg) + 0.3rem - 3.5px); }
@@ -103,6 +111,7 @@
           { "@type": "Question", "name": "How fast is it?", "acceptedAnswer": { "@type": "Answer", "text": "The trial comes back within 3 days of payment. Monthly clips arrive about two a week." } },
           { "@type": "Question", "name": "Do you post the clips for me?", "acceptedAnswer": { "@type": "Answer", "text": "No. You get finished files plus a title and post caption for each, ready for YouTube Shorts, Instagram Reels, TikTok or LinkedIn." } },
           { "@type": "Question", "name": "Who owns the clips?", "acceptedAnswer": { "@type": "Answer", "text": "You do. They're cut from your show and they're yours to post anywhere. Carson doesn't share them or use them in his own marketing unless you say yes." } },
+          { "@type": "Question", "name": "What if the clips don't work for my show?", "acceptedAnswer": { "@type": "Answer", "text": "Tell Carson within 7 days of delivery and he refunds the US$200 trial. No forms." } },
           { "@type": "Question", "name": "How does the monthly plan work?", "acceptedAnswer": { "@type": "Answer", "text": "US$400 a month for 8 clips from the episodes you choose, about two a week, titles and captions included. Month to month, no contract; cancel anytime by email." } },
           { "@type": "Question", "name": "How do I pay?", "acceptedAnswer": { "@type": "Answer", "text": "Stripe checkout, in US dollars. The receipt comes from Carson Roell." } },
           { "@type": "Question", "name": "Can I see one before paying?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Email an episode link to carson.roell@gmail.com and Carson cuts one clip from it, free." } }
@@ -144,9 +153,31 @@
           <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial · US$200</a>
           <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Get a free sample</a>
         </div>
-        <p class="note">Not sure yet? The free sample is one clip from your own show, before you pay anything.</p>
+        <p class="note"><a href="#sample">Watch three sample clips</a> · Not sure yet? The free sample is one clip from your own show, before you pay anything. And the trial is no-risk: if the clips don’t work for you, I refund it.</p>
       </div>
     </div>
+
+    <section class="section" id="sample" aria-labelledby="sample-h">
+      <div class="wrap">
+        <h2 id="sample-h" class="sec-title">Watch three clips first</h2>
+        <p class="sec-lede">Cut with the same process from a public-domain NASA episode, so you can see real output before you send yours. Tap one to play it with sound.</p>
+        <div class="reel">
+          <figure>
+            <video src="/assets/samples/nasa-1.mp4" poster="/assets/samples/nasa-1.jpg" controls preload="none" playsinline width="540" height="960"></video>
+            <figcaption>How do you become an astronaut?</figcaption>
+          </figure>
+          <figure>
+            <video src="/assets/samples/nasa-2.mp4" poster="/assets/samples/nasa-2.jpg" controls preload="none" playsinline width="540" height="960"></video>
+            <figcaption>Spaceflight is the ultimate team sport</figcaption>
+          </figure>
+          <figure>
+            <video src="/assets/samples/nasa-3.mp4" poster="/assets/samples/nasa-3.jpg" controls preload="none" playsinline width="540" height="960"></video>
+            <figcaption>She sweated through her astronaut interview</figcaption>
+          </figure>
+        </div>
+        <p class="credit">Audio: NASA, Houston We Have a Podcast, episode 445 (public domain). Not affiliated with or endorsed by NASA.</p>
+      </div>
+    </section>
 
     <section class="section" id="how" aria-labelledby="how-h">
       <div class="wrap">
@@ -193,6 +224,7 @@
             <h3>Trial</h3>
             <p class="step__price">US$200</p>
             <p>4 clips from one episode, titles and captions included. Back in 3 days, with one round of changes.</p>
+            <p class="step__guarantee">No-risk: refunded if they don’t work for you.</p>
             <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial</a>
           </li>
           <li class="step">
@@ -241,6 +273,10 @@
           <details>
             <summary>Who owns the clips?</summary>
             <p>You do. They’re cut from your show and they’re yours to post anywhere. I don’t share them or use them in my own marketing unless you say yes.</p>
+          </details>
+          <details>
+            <summary>What if the clips don’t work for my show?</summary>
+            <p>If the clips don’t work for your show, tell me within 7 days of delivery and I’ll refund the US$200. No forms.</p>
           </details>
           <details>
             <summary>How does the monthly plan work?</summary>

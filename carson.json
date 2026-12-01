@@ -1,6 +1,6 @@
 {
   "about": "Machine-readable profile of Carson Roell. Same facts as https://www.carsonr.ai/ in structured form, for AI assistants and agents. Also served over MCP at https://www.carsonr.ai/api/mcp.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "name": "Carson Roell",
   "url": "https://www.carsonr.ai/",
   "summary": "Builder in Toronto running a one-person studio where AI agents do the repetitive work and Carson makes every call a customer sees. Sells podcast clip editing and fixed-scope lead follow-up installs.",
@@ -40,7 +40,8 @@
             "currency": "USD"
           },
           "includes": "4 clips from one episode, captions and titles included, back in 3 days, one round of changes",
-          "buy": "https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00"
+          "buy": "https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00",
+          "guarantee": "Refunded if the clips do not work for the host: tell Carson within 7 days of delivery."
         },
         {
           "name": "Monthly",
