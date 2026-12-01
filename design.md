@@ -11,6 +11,8 @@ Atmospheric (dark canvas, one live accent), technical register.
 - Content pages (`/builder`, `/case-study`, `/playbook`): **Long Document**: one prose column (max 68ch), no section eyebrows or numbers.
 - Document page (`/resume`): Long Document, print-first. Must print as dark ink on light paper.
 - Tool page (`/grader`): Workbench: the tool is the page; results below the form.
+- Offer pages (`/clips`): **Narrative Workflow**: the process as numbered stages on the same wire as the homepage map,
+  then pricing, spec, FAQ (`<details>`, mirrored as FAQPage JSON-LD), and one closing CTA.
 
 ## Theme (tokens in `tokens.css`)
 - Paper `oklch(15% 0.012 165)`, raised surfaces `paper-2` / `paper-3` (lighter = higher).

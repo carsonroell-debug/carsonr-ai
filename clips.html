@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Podcast clips for Shorts, Reels and TikTok · Carson Roell</title>
+  <meta name="description" content="Podcast clipping service: send an episode, get 4 vertical clips with captions, titles and post copy in 3 days. US$200 trial, US$400 a month for 8 clips, free sample clip first.">
+  <link rel="canonical" href="https://www.carsonr.ai/clips">
+  <meta name="theme-color" content="#0a1210">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.carsonr.ai/clips">
+  <meta property="og:title" content="Podcast clips: your episode in, four clips out in three days">
+  <meta property="og:description" content="Vertical clips with the hook and captions burned in, plus titles and post copy. US$200 trial, free sample first.">
+  <meta property="og:image" content="https://www.carsonr.ai/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a1210'/%3E%3Crect x='14' y='44' width='12' height='5' fill='%2349e08f'/%3E%3Ctext x='14' y='38' font-family='monospace' font-size='26' fill='%23eef4f1'%3ECR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/site.css">
+  <style>
+    /* Hallmark · genre: atmospheric · macrostructure: Narrative Workflow (offer page) · design-system: design.md · designed-as-app */
+    .offer-hero h1 { font-size: var(--text-display); max-width: 15ch; line-height: 1.04; letter-spacing: -0.035em; }
+    .offer-hero .note { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-neutral); }
+    .live { display: inline-flex; align-items: center; gap: 0.6ch; }
+    .live::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--color-accent); }
+    .sec-title { font-size: var(--text-xl); font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; max-width: 24ch; }
+    .sec-lede { margin-top: var(--space-sm); max-width: 62ch; }
+
+    /* the process, drawn as the same wire as the homepage map */
+    .flow { list-style: none; position: relative; display: grid; gap: var(--space-sm); margin-top: var(--space-xl); padding-left: var(--space-lg); }
+    .flow::before { content: ""; position: absolute; left: 0.3rem; top: 0.75rem; bottom: 0.75rem; width: var(--rule-hair); background: var(--color-accent-dim); }
+    .stage { position: relative; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-node); padding: var(--space-md) var(--space-lg); }
+    .stage::before { content: ""; position: absolute; left: calc(-1 * var(--space-lg) + 0.3rem - 3.5px); top: 1.35rem; width: 7px; height: 7px; border-radius: 50%; background: var(--color-accent); }
+    .stage__k { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-accent); }
+    .stage h3 { margin-top: var(--space-2xs); font-size: var(--text-md); font-weight: 600; }
+    .stage p { margin-top: var(--space-2xs); font-size: var(--text-sm); }
+
+    .pipeline { list-style: none; display: grid; gap: var(--space-md); margin-top: var(--space-xl); }
+    .step { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-node); padding: var(--space-lg); display: grid; gap: var(--space-xs); align-content: start; }
+    .step--main { border-color: var(--color-accent-dim); background: var(--color-paper-3); }
+    .step__k { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-neutral); }
+    .step--main .step__k { color: var(--color-accent); }
+    .step h3 { font-size: var(--text-md); font-weight: 600; }
+    .step__price { font-family: var(--font-mono); font-size: var(--text-lg); color: var(--color-ink); font-variant-numeric: tabular-nums; }
+    .step__price small { font-size: var(--text-sm); color: var(--color-neutral); }
+    .step p:not([class]) { font-size: var(--text-sm); }
+    .step .btn { margin-top: var(--space-sm); justify-self: start; }
+
+    .spec { margin-top: var(--space-xl); display: grid; font-size: var(--text-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+    .spec div { display: grid; gap: var(--space-3xs); padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
+    .spec dt { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-neutral); }
+
+    .faq { margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); max-width: 70ch; }
+    .faq details { border-bottom: var(--rule-hair) solid var(--color-rule); }
+    .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding-block: var(--space-md); color: var(--color-ink); font-weight: 600; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; font-family: var(--font-mono); font-weight: 400; color: var(--color-accent); }
+    .faq details[open] summary::after { content: "–"; }
+    .faq summary:hover { color: var(--color-accent); }
+    .faq summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: 4px; }
+    .faq details p { padding-bottom: var(--space-md); font-size: var(--text-sm); max-width: 62ch; }
+
+    .last { padding-block: var(--space-2xl) var(--space-3xl); }
+    .last__line { font-family: var(--font-outlier); font-size: clamp(2rem, 3vw + 1rem, 3rem); line-height: 1.05; color: var(--color-ink); max-width: 18ch; }
+
+    @media (min-width: 40rem) {
+      .pipeline { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.3fr) minmax(0, 0.95fr); }
+      .spec { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-xl); }
+      .spec div { grid-template-columns: 10ch minmax(0, 1fr); gap: var(--space-md); }
+    }
+    @media (min-width: 60rem) {
+      .flow { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-lg); padding-left: 0; padding-top: var(--space-lg); }
+      .flow::before { left: 0; right: 0; top: 0.3rem; bottom: auto; width: auto; height: var(--rule-hair); }
+      .stage::before { left: var(--space-lg); top: calc(-1 * var(--space-lg) + 0.3rem - 3.5px); }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://www.carsonr.ai/#clips",
+        "name": "Podcast clips",
+        "serviceType": "Podcast clip editing for YouTube Shorts, Instagram Reels and TikTok",
+        "url": "https://www.carsonr.ai/clips",
+        "provider": { "@type": "Person", "@id": "https://www.carsonr.ai/#carson", "name": "Carson Roell", "url": "https://www.carsonr.ai/" },
+        "areaServed": "Worldwide",
+        "offers": [
+          { "@type": "Offer", "name": "Free sample: one clip", "price": "0", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Trial: 4 clips from one episode", "price": "200", "priceCurrency": "USD", "url": "https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00" },
+          { "@type": "Offer", "name": "Monthly: 8 clips a month", "price": "400", "priceCurrency": "USD", "url": "https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What do you need from me?", "acceptedAnswer": { "@type": "Answer", "text": "The episode. The trial checkout asks which one to clip, so a title or link is enough: your RSS feed, a YouTube link or a file all work. Brand colours or a caption style you like are optional." } },
+          { "@type": "Question", "name": "Does it work for audio-only podcasts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Audio-only episodes get an audiogram layout with captions; video episodes are cropped to vertical with captions placed clear of faces." } },
+          { "@type": "Question", "name": "Who picks the moments?", "acceptedAnswer": { "@type": "Answer", "text": "An agent reads the whole transcript and proposes moments; Carson watches every clip and approves it before it reaches you. One round of changes is included." } },
+          { "@type": "Question", "name": "How fast is it?", "acceptedAnswer": { "@type": "Answer", "text": "The trial comes back within 3 days of payment. Monthly clips arrive about two a week." } },
+          { "@type": "Question", "name": "Do you post the clips for me?", "acceptedAnswer": { "@type": "Answer", "text": "No. You get finished files plus a title and post caption for each, ready for YouTube Shorts, Instagram Reels, TikTok or LinkedIn." } },
+          { "@type": "Question", "name": "Who owns the clips?", "acceptedAnswer": { "@type": "Answer", "text": "You do. They're cut from your show and they're yours to post anywhere. Carson doesn't share them or use them in his own marketing unless you say yes." } },
+          { "@type": "Question", "name": "How does the monthly plan work?", "acceptedAnswer": { "@type": "Answer", "text": "US$400 a month for 8 clips from the episodes you choose, about two a week, titles and captions included. Month to month, no contract; cancel anytime by email." } },
+          { "@type": "Question", "name": "How do I pay?", "acceptedAnswer": { "@type": "Answer", "text": "Stripe checkout, in US dollars. The receipt comes from Carson Roell." } },
+          { "@type": "Question", "name": "Can I see one before paying?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Email an episode link to carson.roell@gmail.com and Carson cuts one clip from it, free." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#how">Skip to how it works</a>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <div class="top__id"><a class="wordmark" href="/">Carson Roell</a><span class="crumb">/clips</span></div>
+      <nav class="term" aria-label="Lanes">
+        <span class="term__prompt" aria-hidden="true">~$</span>
+        <span aria-hidden="true">carson</span>
+        <a href="/#clips" class="is-here">--clips</a>
+        <a href="/#systems">--systems</a>
+        <a href="/#hire">--hire</a>
+        <a href="/#agents">--agents</a>
+        <span class="term__caret" aria-hidden="true">▮</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-hero offer-hero">
+      <div class="wrap">
+        <p class="meta-line live" style="margin-top:0; margin-bottom: var(--space-md)">podcast clips · booking now</p>
+        <h1>Your episode in. Four clips out in three days.</h1>
+        <p class="lede">
+          Send an episode and get back vertical clips with the hook and captions burned in, plus a title and
+          post caption for each, ready for YouTube Shorts, Instagram Reels and TikTok. Built for business,
+          coaching and interview shows that publish every week and don’t have an editor for clips.
+        </p>
+        <div class="actions">
+          <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial · US$200</a>
+          <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Get a free sample</a>
+        </div>
+        <p class="note">Not sure yet? The free sample is one clip from your own show, before you pay anything.</p>
+      </div>
+    </div>
+
+    <section class="section" id="how" aria-labelledby="how-h">
+      <div class="wrap">
+        <h2 id="how-h" class="sec-title">How it works</h2>
+        <ol class="flow">
+          <li class="stage">
+            <span class="stage__k">1 · you</span>
+            <h3>Send the episode</h3>
+            <p>RSS feed, YouTube link or a file. The trial checkout asks which episode, so it arrives with the payment.</p>
+          </li>
+          <li class="stage">
+            <span class="stage__k">2 · the agent</span>
+            <h3>The whole transcript gets read</h3>
+            <p>Word-level timestamps, then an agent proposes the moments a stranger would stop scrolling for.</p>
+          </li>
+          <li class="stage">
+            <span class="stage__k">3 · me</span>
+            <h3>I cut and check every clip</h3>
+            <p>9:16, hook first, captions burned in, loudness matched. Any line the transcripts disagree on gets checked by ear.</p>
+          </li>
+          <li class="stage">
+            <span class="stage__k">4 · you</span>
+            <h3>You post</h3>
+            <p>Clips, titles and post captions in one folder, within 3 days. One round of changes included.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-h">
+      <div class="wrap">
+        <h2 id="pricing-h" class="sec-title">Three ways in</h2>
+        <p class="sec-lede">See it on your own show first, test it on one episode, then keep it running. No contracts.</p>
+        <ol class="pipeline">
+          <li class="step">
+            <p class="step__k">step 1 · see it first</p>
+            <h3>Free sample</h3>
+            <p class="step__price">$0</p>
+            <p>One clip from an episode you choose.</p>
+            <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Email an episode</a>
+          </li>
+          <li class="step step--main">
+            <p class="step__k">step 2 · start here</p>
+            <h3>Trial</h3>
+            <p class="step__price">US$200</p>
+            <p>4 clips from one episode, titles and captions included. Back in 3 days, with one round of changes.</p>
+            <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial</a>
+          </li>
+          <li class="step">
+            <p class="step__k">step 3 · keep it running</p>
+            <h3>Monthly</h3>
+            <p class="step__price">US$400 <small>/ month</small></p>
+            <p>8 clips a month from your episodes, about two a week. Month to month, cancel anytime.</p>
+            <a class="btn btn--line" href="https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01">Start monthly</a>
+          </li>
+        </ol>
+        <dl class="spec" aria-label="What every clip includes">
+          <div><dt>format</dt><dd>9:16 vertical, layouts for audio-only and video shows</dd></div>
+          <div><dt>captions</dt><dd>Burned in, word-timed, checked by ear where unsure</dd></div>
+          <div><dt>audio</dt><dd>Loudness-matched to −14 LUFS</dd></div>
+          <div><dt>copy</dt><dd>A title and a post caption for every clip</dd></div>
+          <div><dt>delivery</dt><dd>One folder: clips, titles and captions</dd></div>
+          <div><dt>changes</dt><dd>One round included</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-h">
+      <div class="wrap">
+        <h2 id="faq-h" class="sec-title">Questions hosts ask</h2>
+        <div class="faq">
+          <details>
+            <summary>What do you need from me?</summary>
+            <p>The episode. The trial checkout asks which one to clip, so a title or link is enough: your RSS feed, a YouTube link or a file all work. Brand colours or a caption style you like are optional.</p>
+          </details>
+          <details>
+            <summary>Does it work for audio-only podcasts?</summary>
+            <p>Yes. Audio-only episodes get an audiogram layout with captions; video episodes are cropped to vertical with captions placed clear of faces.</p>
+          </details>
+          <details>
+            <summary>Who picks the moments?</summary>
+            <p>An agent reads the whole transcript and proposes moments; I watch every clip and approve it before it reaches you. One round of changes is included on top.</p>
+          </details>
+          <details>
+            <summary>How fast is it?</summary>
+            <p>The trial comes back within 3 days of payment. Monthly clips arrive about two a week.</p>
+          </details>
+          <details>
+            <summary>Do you post the clips for me?</summary>
+            <p>No. You get finished files plus a title and post caption for each, ready for YouTube Shorts, Instagram Reels, TikTok or LinkedIn.</p>
+          </details>
+          <details>
+            <summary>Who owns the clips?</summary>
+            <p>You do. They’re cut from your show and they’re yours to post anywhere. I don’t share them or use them in my own marketing unless you say yes.</p>
+          </details>
+          <details>
+            <summary>How does the monthly plan work?</summary>
+            <p>US$400 a month for 8 clips from the episodes you choose, about two a week, titles and captions included. Month to month, no contract; cancel anytime by email.</p>
+          </details>
+          <details>
+            <summary>How do I pay?</summary>
+            <p>Stripe checkout, in US dollars. The receipt comes from Carson Roell.</p>
+          </details>
+          <details>
+            <summary>Can I see one before paying?</summary>
+            <p>Yes. <a href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Email me an episode link</a> and I’ll cut one clip from it, free.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="last-h">
+      <div class="wrap">
+        <h2 id="last-h" class="last__line">Start with one episode.</h2>
+        <div class="actions">
+          <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial · US$200</a>
+          <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Get a free sample</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot-mini">
+    <div class="wrap">
+      <p class="foot-mini__links">
+        <a href="mailto:carson.roell@gmail.com">carson.roell@gmail.com</a>
+        <a href="/">carsonr.ai</a>
+        <a href="/builder">How I build</a>
+      </p>
+      <p class="foot-mini__sys">© 2026 Carson Roell · Toronto</p>
+    </div>
+  </footer>
+</body>
+</html>
