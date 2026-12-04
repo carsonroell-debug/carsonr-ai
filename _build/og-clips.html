@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<!-- Source for /assets/og-clips.png (1200x630), the share image for /clips only. Not deployed: _build is in .vercelignore.
+     Same design as Carson's LinkedIn banner and Featured thumbnail (C:/DEV/clip-workbench/marketplaces/linkedin/_src/).
+     The clips are drawn in Clip Studio's style with made-up lines, not a client's show.
+     Re-render: msedge --headless=new --hide-scrollbars --window-size=1200,630 --user-data-dir=<empty temp dir>
+       --virtual-time-budget=6000 --screenshot=assets/og-clips.png file:///C:/DEV/carsonr-ai/_build/og-clips.html -->
+<style>
+:root{--bg:#08090b;--ink:#f4f5f7;--muted:#9aa1ab;--acc:#FFE600;--line:#2a2d33}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{position:relative;background:var(--bg);color:var(--ink);font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif}
+.glow{position:absolute;inset:0;background:
+  radial-gradient(440px 300px at 905px 330px,rgba(255,230,0,.075),transparent 70%),
+  radial-gradient(640px 260px at 760px 120px,rgba(110,130,255,.045),transparent 70%)}
+#wave{position:absolute;left:0;top:500px;width:1200px;height:56px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 92%,transparent)}
+
+.copy{position:absolute;left:72px;top:170px;width:560px}
+.eyebrow{color:var(--acc);font-weight:700;font-size:20px;letter-spacing:.22em}
+h1{margin-top:16px;font-size:58px;line-height:1.0;letter-spacing:-.028em;font-weight:700}
+.sub{margin-top:22px;font-size:24px;color:var(--muted)}
+.url{margin-top:20px;display:inline-flex;align-items:center;gap:11px;border:1.5px solid var(--line);border-radius:999px;
+  padding:9px 23px 10px 19px;font-size:24px;font-weight:600;letter-spacing:.005em}
+.url i{width:0;height:0;border-left:11px solid var(--acc);border-top:7px solid transparent;border-bottom:7px solid transparent}
+
+/* A clip, at 170x302 (9:16). Side clips are the same card scaled from its bottom edge. */
+.card{position:absolute;bottom:0;width:170px;height:302px;border-radius:14px;overflow:hidden;border:1px solid #2f3339;
+  background:radial-gradient(110px 70px at 88% 24%,rgba(90,110,170,.22),transparent 70%),
+             radial-gradient(90px 60px at 6% 70%,rgba(90,110,170,.14),transparent 70%),#030405;
+  box-shadow:0 22px 50px rgba(0,0,0,.7)}
+.card.side{transform:scale(.86);transform-origin:50% 100%;filter:brightness(.82)}
+.card.front{z-index:2}
+.hook{position:absolute;top:21px;left:12px;right:12px;text-align:center;font-weight:700;font-size:12.5px;line-height:1.16}
+.cover{position:absolute;top:57px;left:29px;width:112px;height:112px;border-radius:2px}
+.wf{position:absolute;top:178px;left:16px;width:138px;height:34px}
+.cap{position:absolute;top:232px;left:8px;right:8px;text-align:center;font-weight:700;font-size:14.5px;letter-spacing:.01em}
+.cap b{color:var(--acc);font-weight:700}
+.bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}
+.bar span{display:block;height:100%;background:var(--acc)}
+
+.c1 .cover{background:radial-gradient(circle at 50% 54%,transparent 0 13px,rgba(255,255,255,.55) 13.5px 15px,transparent 15.5px 25px,
+  rgba(255,255,255,.3) 25.5px 27px,transparent 27.5px 37px,rgba(255,255,255,.16) 37.5px 39px,transparent 39.5px),
+  linear-gradient(160deg,#22357a,#0b1230)}
+.c2 .cover{background:radial-gradient(circle at 64% 40%,#ffb347 0 17px,rgba(255,150,60,.25) 18px 30px,transparent 31px),
+  linear-gradient(180deg,#5b1f24 0,#2a0f1d 62%,#140812 100%)}
+.c3 .cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.1) 0 6px,transparent 6px 15px),
+  radial-gradient(circle at 30% 30%,rgba(120,255,210,.25),transparent 60%),linear-gradient(200deg,#0f4a45,#06201e)}
+
+.photo{position:absolute;border-radius:50%;border:2px dashed rgba(255,80,80,.9);display:none}
+.show-photo .photo{display:block}
+.cards{position:absolute;left:0;top:0;width:480px;height:302px;transform:translate(640px,188px) scale(1.06);transform-origin:0 100%}
+</style></head><body>
+<div class="glow"></div>
+<svg id="wave" viewBox="0 0 1200 56" preserveAspectRatio="none"></svg>
+
+<div class="copy">
+  <div class="eyebrow">PODCAST CLIPS</div>
+  <h1>Your best moments,<br>cut for the scroll.</h1>
+  <p class="sub">Hook and captions burned in. Back in 3 days.</p>
+  <div class="url"><i></i>carsonr.ai/clips</div>
+</div>
+
+<div class="cards">
+<div class="card side c1" style="left:0px">
+  <p class="hook">The pricing mistake that cost us a year</p>
+  <div class="cover"></div><svg class="wf" data-seed="11"></svg>
+  <p class="cap">WE WERE <b>UNDERCHARGING</b></p>
+  <div class="bar"><span style="width:38%"></span></div>
+</div>
+<div class="card front c2" style="left:160px">
+  <p class="hook">Why your first hire matters most</p>
+  <div class="cover"></div><svg class="wf" data-seed="23"></svg>
+  <p class="cap">HIRE FOR <b>JUDGMENT</b></p>
+  <div class="bar"><span style="width:64%"></span></div>
+</div>
+<div class="card side c3" style="left:320px">
+  <p class="hook">What I'd tell myself in year one</p>
+  <div class="cover"></div><svg class="wf" data-seed="37"></svg>
+  <p class="cap">JUST <b>RAISE</b> YOUR PRICES</p>
+  <div class="bar"><span style="width:22%"></span></div>
+</div>
+</div>
+<script>
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);
+  t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const NS='http://www.w3.org/2000/svg';
+function bars(svg,{n,w,gap,h,seed,color,hi}){
+  const r=rng(seed);let out='';
+  for(let i=0;i<n;i++){
+    const x=i*(w+gap);
+    let v=Math.abs(Math.sin(i*.23+seed)*.45+Math.sin(i*.061+seed*2)*.35+(r()-.5)*.75);
+    if(r()<.06)v*=.25;                        // the gaps between words
+    v=Math.min(1,Math.max(.08,v));
+    const on=hi&&hi.some(([a,b])=>x>=a&&x<=b);
+    const bh=Math.max(2,v*h*(on?1:.82));
+    out+=`<rect x="${x}" y="${(h-bh)/2}" width="${w}" height="${bh}" rx="${w/2}" fill="${on?'#FFE600':color}"/>`;
+  }
+  svg.setAttribute('viewBox',`0 0 ${n*(w+gap)} ${h}`);svg.innerHTML=out;
+}
+// The whole episode, with the three moments that became the clips lit up under them.
+bars(document.getElementById('wave'),{n:200,w:3,gap:3,h:56,seed:5,color:'#272a31',
+  hi:[[656,804],[814,986],[996,1144]]});
+document.querySelectorAll('.wf').forEach(s=>bars(s,{n:46,w:2,gap:1,h:34,seed:+s.dataset.seed,color:'#e9eaec'}));
+if(location.search.includes('photo'))document.body.classList.add('show-photo');
+</script>
+</body></html>
