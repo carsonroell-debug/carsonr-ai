@@ -27,7 +27,7 @@ The same facts are available as JSON at https://www.carsonr.ai/carson.json and o
 
 - Email: carson.roell@gmail.com
 - Book a call: https://calendly.com/carson-roell/one-on-one
-- LinkedIn: https://www.linkedin.com/in/carson-roell
+- LinkedIn: https://www.linkedin.com/in/carson-roell-914433254
 - GitHub: https://github.com/carsonroell-debug and https://github.com/carsonlabs
 - Based in Toronto, Ontario (Eastern Time)
 
