@@ -17,7 +17,7 @@ body {
 }
 a { color: var(--color-ink); text-decoration-color: var(--color-accent-dim); text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-color: var(--color-accent); }
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; border-radius: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; border-radius: 4px; }
 img { display: block; max-width: 100%; height: auto; }
 strong, b { color: var(--color-ink); font-weight: 600; }
 em { font-style: italic; }
@@ -36,6 +36,11 @@ code, pre, kbd, .mono { font-family: var(--font-mono); }
 .crumb { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-neutral); }
 .term { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2xs) 0.9ch; font-family: var(--font-mono); font-size: var(--text-sm); color: var(--color-neutral); }
 .term__prompt { color: var(--color-accent); }
+.term__who { white-space: nowrap; }
+/* Phones: "~$ carson" on its own line and the four lanes together on the next, whichever font has
+   loaded. Left to wrap freely, the line broke in a new place once Geist Mono arrived, which pushed
+   the whole page down 27px (layout shift 0.35 on a slow phone connection, 2026-12-17). */
+@media (max-width: 40rem) { .term__who { flex-basis: 100%; } }
 .term a { color: var(--color-ink); white-space: nowrap; text-decoration: none; border-bottom: var(--rule-hair) solid var(--color-rule-2); transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
 .term a:hover, .term a.is-here { color: var(--color-accent); border-color: var(--color-accent); }
 .term__caret { color: var(--color-accent); animation: blink 1.05s steps(2) infinite; }

@@ -36,8 +36,7 @@
     <div class="wrap top__in">
       <div class="top__id"><a class="wordmark" href="/">Carson Roell</a><span class="crumb">/case-study</span></div>
       <nav class="term" aria-label="Lanes">
-        <span class="term__prompt" aria-hidden="true">~$</span>
-        <span aria-hidden="true">carson</span>
+        <span class="term__who" aria-hidden="true"><span class="term__prompt">~$</span> carson</span>
         <a href="/clips">--clips</a>
         <a href="/builder">--systems</a>
         <a href="/resume" class="is-here">--hire</a>
@@ -136,7 +135,7 @@
           résumé instead: HN’s candidate template is a fixed set of labelled fields, and three or more
           of them together is something no employer post produces.
         </p>
-<pre><code><span class="c">// candidate-filter.mjs — detected by SHAPE, not keyword.</span>
+<pre tabindex="0"><code><span class="c">// candidate-filter.mjs — detected by SHAPE, not keyword.</span>
 const CANDIDATE_FIELDS = [
   /(^|[\s|·&gt;])location\s*:/i,
   /(^|[\s|·&gt;])remote\s*:/i,
@@ -193,7 +192,7 @@ export const CANDIDATE_MIN_FIELDS = 3;</code></pre>
           for engineering leaders reads <em>“… $200k–$275k Ashby is the all-in-one recruiting
           platform”</em>, and the trailing sentence made it a recruiting job.
         </p>
-<pre><code><span class="c">// Cut at the first sentence end, then drop the trailing pipe-delimited
+<pre tabindex="0"><code><span class="c">// Cut at the first sentence end, then drop the trailing pipe-delimited
 // field — which is where the prose starts once a header has 3+ fields.</span>
 export function titlePart(title) {
   const head = String(title || "")
@@ -207,7 +206,7 @@ export function titlePart(title) {
           clock time. A lookbehind keeps <em>“apply by 5&nbsp;pm ET”</em> from reading as a product
           manager:
         </p>
-<pre><code>/(?&lt;!\d)(?&lt;!\d )\bpms?\b(?!\s*[-–—]?\s*(?:e[sd]t|p[sd]t|c[sd]t|m[sd]t|utc|gmt))/i</code></pre>
+<pre tabindex="0"><code>/(?&lt;!\d)(?&lt;!\d )\bpms?\b(?!\s*[-–—]?\s*(?:e[sd]t|p[sd]t|c[sd]t|m[sd]t|utc|gmt))/i</code></pre>
         <p>
           The whole thing lives in its own module rather than inside the scraper, because the scraper
           does network I/O at import time and I wanted these rules testable without touching the
@@ -251,7 +250,7 @@ export function titlePart(title) {
           Ten cases, all built from real postings rather than invented strings, no dependencies, run with
           the Node built-in test runner:
         </p>
-<pre><code>$ npm run test:job-radar
+<pre tabindex="0"><code>$ npm run test:job-radar
 
 ✔ the Scribd Lead PM that started this is rejected
 ✔ the two genuine engineering targets survive
