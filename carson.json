@@ -92,12 +92,6 @@
       "public": false
     },
     {
-      "name": "Muse",
-      "what": "Carson's personal agent: a dashboard on his phone plus Telegram. Background agents on a server run errands, and nothing goes out without his approval.",
-      "status": "Running, private",
-      "public": false
-    },
-    {
       "name": "Foreman",
       "what": "The studio's scheduler and watchdog: runs the recurring jobs, checks the agents are alive, and commits and backs up the code every hour.",
       "status": "Running, private",

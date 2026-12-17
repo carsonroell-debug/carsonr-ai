@@ -16,7 +16,6 @@ The same facts are available as JSON at https://www.carsonr.ai/carson.json and o
 ## Work
 
 - Clip Studio: turns a podcast episode (RSS feed, YouTube or a file) into captioned vertical clips, titles and post copy. Python, Whisper, ffmpeg. In production since November 2026. Private.
-- Muse: Carson's personal agent, a phone dashboard plus Telegram. Agents on a server run errands, and nothing goes out without his approval. Private.
 - Foreman: the studio's scheduler and watchdog. Runs recurring jobs, checks the agents are alive, backs up the code every hour. Private.
 - [Cold Email Grader](https://www.carsonr.ai/grader): paste a cold email, get a scored teardown and a rewrite. Runs on Claude.
 - [LinkRescue](https://www.linkrescue.io): agent-native commerce observability; affiliate link checks over MCP and a REST API.
