@@ -40,7 +40,8 @@
             "currency": "USD"
           },
           "includes": "4 clips from one episode, captions and titles included, back in 3 days, one round of changes",
-          "buy": "https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00",
+          "available_from": "2027-02-01",
+          "waitlist": "mailto:carson.roell@gmail.com?subject=Podcast%20clips%20waitlist%20(Feb%202027)",
           "guarantee": "Refunded if the clips do not work for the host: tell Carson within 7 days of delivery."
         },
         {
@@ -51,7 +52,8 @@
             "interval": "month"
           },
           "includes": "8 clips a month from the host's episodes, about two a week. Month to month, cancel anytime.",
-          "buy": "https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01"
+          "available_from": "2027-02-01",
+          "waitlist": "mailto:carson.roell@gmail.com?subject=Podcast%20clips%20waitlist%20(Feb%202027)"
         }
       ],
       "spec": {

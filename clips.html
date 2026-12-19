@@ -6,7 +6,7 @@
   <title>Podcast clips for Shorts, Reels and TikTok · Carson Roell</title>
   <meta name="description" content="Podcast clipping service: send an episode, get 4 vertical clips with captions, titles and post copy in 3 days. US$200 trial, US$400 a month for 8 clips, free sample clip first.">
   <link rel="canonical" href="https://www.carsonr.ai/clips">
-  <meta name="theme-color" content="#0a1210">
+  <meta name="theme-color" content="#f3efe6">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.carsonr.ai/clips">
   <meta property="og:title" content="Podcast clips: your episode in, four clips out in three days">
@@ -16,12 +16,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Podcast clips: your best moments, cut for the scroll. Hook and captions burned in, back in 3 days.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a1210'/%3E%3Crect x='14' y='44' width='12' height='5' fill='%2349e08f'/%3E%3Ctext x='14' y='38' font-family='monospace' font-size='26' fill='%23eef4f1'%3ECR%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171512'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23f3efe6' text-anchor='middle'%3ECR%3C/text%3E%3Crect x='6' y='26' width='20' height='2' fill='%23c2410c'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/tokens.css">
   <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/operator.css">
   <style>
     /* Hallmark · genre: atmospheric · macrostructure: Narrative Workflow (offer page) · design-system: design.md · designed-as-app */
     .offer-hero h1 { font-size: var(--text-display); max-width: 15ch; line-height: 1.04; letter-spacing: -0.035em; }
@@ -101,8 +99,8 @@
         "areaServed": "Worldwide",
         "offers": [
           { "@type": "Offer", "name": "Free sample: one clip", "price": "0", "priceCurrency": "USD" },
-          { "@type": "Offer", "name": "Trial: 4 clips from one episode", "price": "200", "priceCurrency": "USD", "url": "https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00" },
-          { "@type": "Offer", "name": "Monthly: 8 clips a month", "price": "400", "priceCurrency": "USD", "url": "https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01" }
+          { "@type": "Offer", "name": "Trial: 4 clips from one episode", "price": "200", "priceCurrency": "USD", "availabilityStarts": "2027-02-01" },
+          { "@type": "Offer", "name": "Monthly: 8 clips a month", "price": "400", "priceCurrency": "USD", "availabilityStarts": "2027-02-01" }
         ]
       },
       {
@@ -116,8 +114,8 @@
           { "@type": "Question", "name": "Who owns the clips?", "acceptedAnswer": { "@type": "Answer", "text": "You do. They're cut from your show and they're yours to post anywhere. Carson doesn't share them or use them in his own marketing unless you say yes." } },
           { "@type": "Question", "name": "What if the clips don't work for my show?", "acceptedAnswer": { "@type": "Answer", "text": "Tell Carson within 7 days of delivery and he refunds the US$200 trial. No forms." } },
           { "@type": "Question", "name": "How does the monthly plan work?", "acceptedAnswer": { "@type": "Answer", "text": "US$400 a month for 8 clips from the episodes you choose, about two a week, titles and captions included. Month to month, no contract; cancel anytime by email." } },
-          { "@type": "Question", "name": "How do I pay?", "acceptedAnswer": { "@type": "Answer", "text": "Stripe checkout, in US dollars. The receipt comes from Carson Roell." } },
-          { "@type": "Question", "name": "Can I see one before paying?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Email an episode link to carson.roell@gmail.com and Carson cuts one clip from it, free." } }
+          { "@type": "Question", "name": "How do I pay?", "acceptedAnswer": { "@type": "Answer", "text": "Stripe checkout, in US dollars, once booking opens in February 2027. The receipt comes from Carson Roell." } },
+          { "@type": "Question", "name": "Can I see one before paying?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Email an episode link to carson.roell@gmail.com and Carson cuts one clip from it, free. Samples go out from February 2027." } }
         ]
       }
     ]
@@ -127,16 +125,14 @@
 <body>
   <a class="skip" href="#how">Skip to how it works</a>
 
-  <header class="top">
-    <div class="wrap top__in">
-      <div class="top__id"><a class="wordmark" href="/">Carson Roell</a><span class="crumb">/clips</span></div>
-      <nav class="term" aria-label="Lanes">
-        <span class="term__who" aria-hidden="true"><span class="term__prompt">~$</span> carson</span>
-        <a href="/clips" class="is-here">--clips</a>
-        <a href="/builder">--systems</a>
-        <a href="/resume">--hire</a>
-        <a href="/llms.txt">--agents</a>
-        <span class="term__caret" aria-hidden="true">▮</span>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="/" aria-label="Carson Roell, home">Carson Roell<span>.</span></a>
+      <nav class="nav" aria-label="Site">
+        <a href="/#proof">Proof</a>
+        <a href="/playbook">Playbook</a>
+        <a class="hide-s" href="/grader">Grader</a>
+        <a href="/resume">Résumé</a>
       </nav>
     </div>
   </header>
@@ -144,7 +140,7 @@
   <main>
     <div class="doc-hero offer-hero">
       <div class="wrap">
-        <p class="meta-line live" style="margin-top:0; margin-bottom: var(--space-md)">podcast clips · booking now</p>
+        <p class="meta-line live" style="margin-top:0; margin-bottom: var(--space-md)">podcast clips · booking opens Feb 2027</p>
         <h1>Your episode in. Four clips out in three days.</h1>
         <p class="lede">
           Send an episode and get back vertical clips with the hook and captions burned in, plus a title and
@@ -152,10 +148,10 @@
           coaching and interview shows that publish every week and don’t have an editor for clips.
         </p>
         <div class="actions">
-          <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial · US$200</a>
-          <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Get a free sample</a>
+          <a class="btn btn--solid" href="mailto:carson.roell@gmail.com?subject=Podcast%20clips%20waitlist%20(Feb%202027)&amp;body=Show%20name%20and%20link%3A%20">Join the Feb 2027 waitlist</a>
+          <a class="btn btn--line" href="#sample">Watch three sample clips</a>
         </div>
-        <p class="note"><a href="#sample">Watch three sample clips</a> · Not sure yet? The free sample is one clip from your own show, before you pay anything. And the trial is no-risk: if the clips don’t work for you, I refund it.</p>
+        <p class="note">Checkout is paused until booking opens in February 2027. Join the waitlist and you’ll hear from me first. The free sample is one clip from your own show, before you pay anything. And the trial is no-risk: if the clips don’t work for you, I refund it.</p>
       </div>
     </div>
 
@@ -212,7 +208,7 @@
     <section class="section" id="pricing" aria-labelledby="pricing-h">
       <div class="wrap">
         <h2 id="pricing-h" class="sec-title">Three ways in</h2>
-        <p class="sec-lede">See it on your own show first, test it on one episode, then keep it running. No contracts.</p>
+        <p class="sec-lede">See it on your own show first, test it on one episode, then keep it running. No contracts. Booking opens February 2027.</p>
         <ol class="pipeline">
           <li class="step">
             <p class="step__k">step 1 · see it first</p>
@@ -220,6 +216,7 @@
             <p class="step__price">$0</p>
             <p>One clip from an episode you choose.</p>
             <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Email an episode</a>
+            <p class="step__k">samples go out from Feb 2027</p>
           </li>
           <li class="step step--main">
             <p class="step__k">step 2 · start here</p>
@@ -227,14 +224,14 @@
             <p class="step__price">US$200</p>
             <p>4 clips from one episode, titles and captions included. Back in 3 days, with one round of changes.</p>
             <p class="step__guarantee">No-risk: refunded if they don’t work for you.</p>
-            <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial</a>
+            <a class="btn btn--solid" href="mailto:carson.roell@gmail.com?subject=Podcast%20clips%20waitlist%20(Feb%202027)&amp;body=Show%20name%20and%20link%3A%20">Join the waitlist</a>
           </li>
           <li class="step">
             <p class="step__k">step 3 · keep it running</p>
             <h3>Monthly</h3>
             <p class="step__price">US$400 <small>/ month</small></p>
             <p>8 clips a month from your episodes, about two a week. Month to month, cancel anytime.</p>
-            <a class="btn btn--line" href="https://buy.stripe.com/9B63cv1gpegmfwL5wY7kc01">Start monthly</a>
+            <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Podcast%20clips%20waitlist%20(Feb%202027)&amp;body=Show%20name%20and%20link%3A%20">Join the waitlist</a>
           </li>
         </ol>
         <dl class="spec" aria-label="What every clip includes">
@@ -286,11 +283,11 @@
           </details>
           <details>
             <summary>How do I pay?</summary>
-            <p>Stripe checkout, in US dollars. The receipt comes from Carson Roell.</p>
+            <p>Stripe checkout, in US dollars, once booking opens in February 2027. The receipt comes from Carson Roell.</p>
           </details>
           <details>
             <summary>Can I see one before paying?</summary>
-            <p>Yes. <a href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Email me an episode link</a> and I’ll cut one clip from it, free.</p>
+            <p>Yes. <a href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Email me an episode link</a> and I’ll cut one clip from it, free. Samples go out from February 2027.</p>
           </details>
         </div>
       </div>
@@ -298,9 +295,9 @@
 
     <section class="last" aria-labelledby="last-h">
       <div class="wrap">
-        <h2 id="last-h" class="last__line">Start with one episode.</h2>
+        <h2 id="last-h" class="last__line">Start with one episode, in February.</h2>
         <div class="actions">
-          <a class="btn btn--solid" href="https://buy.stripe.com/4gMdR9f7f3BIesH9Ne7kc00">Start the trial · US$200</a>
+          <a class="btn btn--solid" href="mailto:carson.roell@gmail.com?subject=Podcast%20clips%20waitlist%20(Feb%202027)&amp;body=Show%20name%20and%20link%3A%20">Join the Feb 2027 waitlist</a>
           <a class="btn btn--line" href="mailto:carson.roell@gmail.com?subject=Free%20podcast%20clip&amp;body=Episode%20link%3A%20">Get a free sample</a>
         </div>
       </div>
