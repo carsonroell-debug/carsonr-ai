@@ -1,0 +1,83 @@
+/* operator.css · the bone theme from the www.carsonr.ai home page (scroll-portfolio/builds/operator-01),
+ * for /resume, /playbook and /grader. Load it AFTER /tokens.css and /site.css: it re-points the same
+ * tokens, so every component in site.css follows without being rewritten. Other pages (clips, builder,
+ * case-study) don't load it and keep the dark theme. Keep the values in step with the home page.
+ * No webfonts: system serif / sans / mono, same as the home page. (2026-12-19)
+ */
+:root {
+  color-scheme: light;
+  --color-paper:      #f3efe6;
+  --color-paper-2:    #ebe5d8;
+  --color-paper-3:    #e2dbcb;
+  --color-rule:       #d3cbb9;
+  --color-rule-2:     #b9b09c;
+  --color-neutral:    #6b655b;
+  --color-muted:      #3d3933;
+  --color-ink:        #171512;
+  /* one accent: burnt orange. --color-accent is used for TEXT in site.css, so it is the darker,
+     text-safe shade; the brighter one is for marks and fills only. */
+  --color-accent:     #9a330a;
+  --color-accent-hi:  #c2410c;
+  --color-accent-dim: #d29a7c;
+  --color-accent-ink: #f3efe6;
+  --color-focus:      #c2410c;
+  --color-good:       #171512; /* grader: high scores in ink, so good, middling and poor read apart */
+  --color-mid:        #a16207;
+  --color-bad:        #b42318;
+
+  --font-display: "Iowan Old Style", "Charter", "Source Serif Pro", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-outlier: var(--font-display);
+  --font-body:    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono:    ui-monospace, "SFMono-Regular", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, monospace;
+  --radius-node: 3px;
+  --page-max: 72rem;
+  --page-gutter: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+/* serif headings at book weight, like the home page */
+h1, h2, h3, h4 { font-weight: 400 !important; letter-spacing: -0.018em; }
+.doc-hero h1 { font-size: clamp(2.1rem, 3vw + 1rem, 3.25rem); line-height: 1.08; }
+.prose h2, .endcap h2 { font-size: clamp(1.6rem, 1.6vw + 1rem, 2.15rem); }
+.prose h3 { font-weight: 500 !important; }
+.cv h2 { font-family: var(--font-mono); font-size: var(--text-xs) !important; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-accent); }
+.entry__head b { font-family: var(--font-display); font-size: 1.1rem; font-weight: 500; }
+.split h3, .skills h3 { font-family: var(--font-mono); font-size: var(--text-xs) !important; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* buttons: square-ish, ink solid, as on the home page */
+.btn { border-radius: 3px; font-weight: 500; }
+.btn--solid { background: var(--color-ink); color: var(--color-paper); border-color: var(--color-ink); }
+.btn--solid:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-paper); }
+.btn--line { border-color: var(--color-ink); }
+.btn--line:hover { background: var(--color-paper-2); color: var(--color-ink); border-color: var(--color-ink); }
+
+/* the home page's top bar, replacing the terminal nav on these pages */
+.bar { position: sticky; top: 0; z-index: var(--z-sticky); background: color-mix(in srgb, var(--color-paper) 92%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid var(--color-rule); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.5rem; }
+.mark { font: 600 1.05rem/1 var(--font-display); color: var(--color-ink); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+.mark span { color: var(--color-accent-hi); }
+.nav { display: flex; gap: clamp(0.9rem, 2vw, 1.6rem); align-items: center; }
+.nav a { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.04em; text-decoration: none; color: var(--color-muted); white-space: nowrap; }
+.nav a:hover { color: var(--color-accent); }
+.nav a[aria-current="page"] { color: var(--color-ink); border-bottom: 1px solid var(--color-accent-hi); padding-bottom: 0.15rem; }
+.nav .hide-s { display: none; }
+@media (min-width: 46rem) { .nav .hide-s { display: inline; } }
+
+/* code blocks: the ink panel from the home page */
+.prose pre, pre.prompt { background: var(--color-ink); color: #ece6da; border: 0; border-radius: 3px; padding: 1.25rem 1.35rem; }
+.prose pre .c { color: #8f887b; }
+.prompt .an { color: #f0b48f !important; }
+
+.prose blockquote { border-left: 2px solid var(--color-accent-hi); padding-left: var(--space-lg); }
+.callout--flag { border-color: var(--color-accent-dim); background: color-mix(in srgb, var(--color-accent-hi) 6%, var(--color-paper)); }
+.fact b { font-family: var(--font-display); font-weight: 400; }
+.prose li::marker, .entry li::marker { color: var(--color-accent-hi); }
+
+/* form fields on the grader */
+textarea, input[type="text"] { background: #fbf9f4 !important; color: var(--color-ink) !important; border-color: var(--color-rule-2) !important; }
+textarea::placeholder, input::placeholder { color: #736d62; }
+
+@media print {
+  :root { --color-paper: #fff; --color-paper-2: #fff; --color-ink: #000; --color-muted: #222; --color-neutral: #555; --color-accent: #7a2a08; }
+  .bar { display: none !important; }
+  .prose pre, pre.prompt { background: #fff; color: #000; border: 1px solid #999; }
+}
