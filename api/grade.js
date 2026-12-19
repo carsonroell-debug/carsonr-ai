@@ -67,6 +67,10 @@ module.exports = async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(405).json({ error: "POST only" });
   }
+  // No key configured (fresh preview, rotated key): say so plainly instead of failing upstream.
+  if (!process.env.ANTHROPIC_API_KEY) {
+    return res.status(503).json({ error: "The grader is offline right now. The rules it checks are in the Field Notes at /playbook." });
+  }
 
   const now = Date.now();
   if (now > globalReset) {
